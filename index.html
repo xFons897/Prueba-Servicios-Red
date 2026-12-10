@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FC Barcelona · Més que un club</title>
+  <style>
+    :root {
+      --blau: #004d98;
+      --grana: #a50044;
+      --oro: #edbb00;
+      --texto: #1d1d1f;
+      --fondo: #f6f7fb;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      color: var(--texto);
+      background: var(--fondo);
+      line-height: 1.6;
+    }
+    header {
+      background: repeating-linear-gradient(90deg, var(--blau) 0 80px, var(--grana) 80px 160px);
+      color: #fff;
+      text-align: center;
+      padding: 80px 20px;
+    }
+    header h1 {
+      font-size: clamp(2.2rem, 6vw, 4rem);
+      letter-spacing: 2px;
+      text-shadow: 0 3px 12px rgba(0,0,0,.45);
+    }
+    header p {
+      font-size: 1.3rem;
+      color: var(--oro);
+      font-weight: 600;
+      text-shadow: 0 2px 8px rgba(0,0,0,.5);
+    }
+    nav {
+      background: #111;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 6px;
+      padding: 10px;
+      position: sticky;
+      top: 0;
+    }
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      padding: 6px 14px;
+      border-radius: 20px;
+      font-size: .95rem;
+    }
+    nav a:hover { background: var(--grana); }
+    main { max-width: 900px; margin: 0 auto; padding: 40px 20px; }
+    section { margin-bottom: 48px; }
+    h2 {
+      color: var(--blau);
+      border-left: 6px solid var(--grana);
+      padding-left: 12px;
+      margin-bottom: 16px;
+    }
+    .datos {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 14px;
+    }
+    .dato {
+      background: #fff;
+      border-radius: 12px;
+      padding: 18px;
+      box-shadow: 0 2px 10px rgba(0,0,0,.06);
+      border-top: 4px solid var(--blau);
+    }
+    .dato:nth-child(even) { border-top-color: var(--grana); }
+    .dato strong { display: block; font-size: 1.3rem; color: var(--grana); }
+    ul.leyendas { list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; }
+    ul.leyendas li {
+      background: #fff;
+      padding: 14px 16px;
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(0,0,0,.05);
+    }
+    ul.leyendas li span { display: block; font-size: .9rem; color: #666; }
+    .champions { display: flex; flex-wrap: wrap; gap: 10px; }
+    .champions span {
+      background: var(--blau);
+      color: #fff;
+      padding: 8px 16px;
+      border-radius: 20px;
+      font-weight: 600;
+    }
+    .champions span:nth-child(even) { background: var(--grana); }
+    footer {
+      background: #111;
+      color: #bbb;
+      text-align: center;
+      padding: 24px;
+      font-size: .9rem;
+    }
+    footer b { color: var(--oro); }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>FC BARCELONA</h1>
+    <p>Més que un club</p>
+  </header>
+
+  <nav>
+    <a href="#historia">Historia</a>
+    <a href="#datos">Datos</a>
+    <a href="#champions">Champions</a>
+    <a href="#leyendas">Leyendas</a>
+    <a href="#estadio">Estadio</a>
+    <a href="titulos.html">Títulos</a>
+  </nav>
+
+  <main>
+    <section id="historia">
+      <h2>Historia</h2>
+      <p>
+        El Futbol Club Barcelona se fundó el <strong>29 de noviembre de 1899</strong> por iniciativa
+        del suizo <strong>Joan Gamper</strong>, junto a un grupo de aficionados suizos, ingleses y catalanes.
+        Con el tiempo se convirtió en un símbolo de Cataluña y en uno de los clubes más
+        laureados y seguidos del mundo. Su estilo de juego, basado en la posesión y el toque,
+        marcó época con el “Dream Team” de Johan Cruyff y con el Barça de Pep Guardiola.
+      </p>
+    </section>
+
+    <section id="datos">
+      <h2>Datos básicos</h2>
+      <div class="datos">
+        <div class="dato">Fundación<strong>1899</strong></div>
+        <div class="dato">Ciudad<strong>Barcelona</strong></div>
+        <div class="dato">Colores<strong>Blaugrana</strong></div>
+        <div class="dato">Estadio<strong>Camp Nou</strong></div>
+        <div class="dato">Apodo<strong>Culés</strong></div>
+        <div class="dato">Cantera<strong>La Masia</strong></div>
+      </div>
+    </section>
+
+    <section id="champions">
+      <h2>Copas de Europa / Champions League</h2>
+      <div class="champions">
+        <span>1992 · Wembley</span>
+        <span>2006 · París</span>
+        <span>2009 · Roma</span>
+        <span>2011 · Wembley</span>
+        <span>2015 · Berlín</span>
+      </div>
+    </section>
+
+    <section id="leyendas">
+      <h2>Leyendas del club</h2>
+      <ul class="leyendas">
+        <li>Lionel Messi <span>Máximo goleador de la historia del club</span></li>
+        <li>Johan Cruyff <span>Jugador y entrenador del “Dream Team”</span></li>
+        <li>Xavi Hernández <span>Cerebro del centro del campo</span></li>
+        <li>Andrés Iniesta <span>Magia y goles decisivos</span></li>
+        <li>Carles Puyol <span>Capitán y corazón del equipo</span></li>
+        <li>Ladislao Kubala <span>Ídolo de los años 50</span></li>
+      </ul>
+    </section>
+
+    <section id="estadio">
+      <h2>El Camp Nou</h2>
+      <p>
+        Inaugurado en <strong>1957</strong>, el Camp Nou es el estadio más grande de Europa.
+        Tras una profunda remodelación, el equipo volvió a jugar en él en noviembre de 2025,
+        y las obras continúan para ampliar su capacidad por encima de los 100.000 espectadores.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    Hecho con cariño blaugrana · <b>Visca el Barça!</b>
+  </footer>
+
+</body>
+</html>
